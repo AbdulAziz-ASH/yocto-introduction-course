@@ -1,0 +1,19 @@
+# Environment
+export PATH="$PATH:$HOME/Workspace/iomico-course/l1/aarch64--glibc--stable-2024.05-1/bin"
+export CROSS_COMPILE=aarch64-linux-
+
+# Make and build
+make clean 
+make
+
+# verify Architecture
+file hello libmessage.so
+
+# Inspect
+aarch64-linux-readelf -d hello | grep NEEDED       
+aarch64-linux-nm hello | grep print_message            
+aarch64-linux-nm -D libmessage.so | grep print_message   
+aarch64-linux-nm -D libmessage.so | grep " U "            
+aarch64-linux-readelf -d libmessage.so | grep NEEDED      
+aarch64-linux-readelf -d hello | grep -i path             
+

@@ -1,0 +1,8 @@
+]633;E;aarch64-linux-readelf -d hello;018991d9-2b0f-4222-8b68-5c4d5c8ed241]633;C 0x0000000000000001 (NEEDED)             Shared library: [libmessage.so]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+                 U print_message
+00000000000005b4 T print_message
+                 U puts@GLIBC_2.17
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [libmessage.so]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
